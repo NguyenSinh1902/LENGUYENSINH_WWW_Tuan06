@@ -10,7 +10,7 @@
 
     <bean id="student2" class="iuh.fit.se.lab06.example2.Student">
         <property name="id" value="002"/>
-        <property name="name" value="Nguyen Van B"/>
+        <property name="name" value="Le Nguyen Sinh 002"/>
         <property name="class_" ref="class1"/>
     </bean>
 </beans>

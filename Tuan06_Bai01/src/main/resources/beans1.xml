@@ -5,6 +5,6 @@
 
     <bean id="student1" class="iuh.fit.se.lab06.example1.Student">
         <property name="id" value="001"/>
-        <property name="name" value="Nguyen Van A"/>
+        <property name="name" value="Le Nguyen Sinh 001"/>
     </bean>
 </beans>

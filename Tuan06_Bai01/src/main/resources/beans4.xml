@@ -16,7 +16,7 @@
     </bean>
 
     <bean id="person" class="iuh.fit.se.lab06.example4.Person">
-        <property name="name" value="Nguyen Van A"/>
+        <property name="name" value="Le Nguyen Sinh 004"/>
         <property name="age" value="20"/>
         <property name="addresses">
             <list>

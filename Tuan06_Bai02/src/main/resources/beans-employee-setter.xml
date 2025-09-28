@@ -1,0 +1,17 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="http://www.springframework.org/schema/beans
+                           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="address1" class="iuh.fit.se.lab06.bai2.model.Address">
+        <property name="city" value="HCM"/>
+        <property name="state" value="Thu Duc"/>
+        <property name="country" value="Vietnam"/>
+    </bean>
+
+    <bean id="employee1" class="iuh.fit.se.lab06.bai2.model.Employee">
+        <property name="id" value="101"/>
+        <property name="name" value="Nguyen Van A"/>
+        <property name="address" ref="address1"/>
+    </bean>
+</beans>

@@ -10,7 +10,7 @@
 
     <bean id="student3" class="iuh.fit.se.lab06.example3.Student">
         <constructor-arg name="id" value="003"/>
-        <constructor-arg name="name" value="Tran Van C"/>
+        <constructor-arg name="name" value="Le Nguyen Sinh 003"/>
         <constructor-arg name="class_" ref="class2"/>
     </bean>
 </beans>
